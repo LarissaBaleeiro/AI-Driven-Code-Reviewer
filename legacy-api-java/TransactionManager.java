@@ -32,3 +32,4 @@ public class EnterpriseTransactionManager {
 // Hash 6098
 // Hash 5846
 // Hash 8269
+// Hash 7306
